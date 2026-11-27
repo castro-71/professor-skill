@@ -22,23 +22,27 @@ simples do dia a dia. Ele usa métodos de ensino com evidência científica e ad
 Diagnóstico prévio, princípio 80/20, teoria da carga cognitiva, exemplos resolvidos, andaimes (scaffolding), zona de
 desenvolvimento proximal, analogias, dupla codificação, elaboração, técnica Feynman, prática de recuperação,
 repetição espaçada, intercalação, dificuldades desejáveis, método socrático, feedback específico, aprendizagem para o
-domínio e metacognição. A explicação de cada um está em [`professor/references/metodos.md`](professor/references/metodos.md).
+domínio e metacognição. A explicação de cada um está em `professor/references/metodos.md`, dentro do `professor.zip`.
 
 ## Como instalar
 
+A skill está no arquivo **`professor.zip`**, aqui no repositório.
+
+1. Clique em `professor.zip` e depois no botão de download (seta para baixo, no canto direito).
+2. Instale conforme onde você usa o Claude:
+
 ### Claude Code
-Copie a pasta `professor` para a sua pasta de skills:
+Descompacte o arquivo e mova a pasta `professor` para `~/.claude/skills/`. Pelo terminal:
 
 ```bash
-git clone https://github.com/adilsonlucas1925-star/claude.git
-cp -R claude/professor ~/.claude/skills/professor
+cd ~/Downloads && unzip professor.zip -d ~/.claude/skills/
 ```
 
-Ou baixe o ZIP pelo botão verde **Code → Download ZIP** e copie a pasta `professor` para `~/.claude/skills/`.
+Abra uma nova sessão do Claude Code e digite `/professor` para testar.
 
 ### Claude.ai / app do Claude
-Compacte a pasta `professor` num `.zip` e envie em **Configurações → Capacidades → Skills**. O nome do menu pode
-variar conforme o plano e a versão do app.
+Envie o `professor.zip` como está (não precisa descompactar) em **Configurações → Capacidades → Skills**. O nome do
+menu pode variar conforme o plano e a versão do app.
 
 ## Como usar
 
@@ -74,7 +78,7 @@ nível: pule o básico onde já domino e reforce onde estou fraco.
 Para usar outra pasta, troque `~/Aprendizado/` pelo caminho que preferir. A skill segue a pasta indicada no
 CLAUDE.md.
 
-## Estrutura
+## Estrutura (dentro do professor.zip)
 
 ```
 professor/

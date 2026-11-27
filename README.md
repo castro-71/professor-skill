@@ -30,8 +30,8 @@ domínio e metacognição. A explicação de cada um está em [`professor/refere
 Copie a pasta `professor` para a sua pasta de skills:
 
 ```bash
-git clone https://github.com/<seu-usuario>/professor-skill.git
-cp -R professor-skill/professor ~/.claude/skills/professor
+git clone https://github.com/adilsonlucas1925-star/claude.git
+cp -R claude/professor ~/.claude/skills/professor
 ```
 
 Ou baixe o ZIP pelo botão verde **Code → Download ZIP** e copie a pasta `professor` para `~/.claude/skills/`.
